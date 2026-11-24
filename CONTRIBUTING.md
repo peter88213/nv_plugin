@@ -17,7 +17,7 @@ Please be sure to follow the
 │   └── tools/ 
 │       ├── inliner.py
 │       └── package_builder.py
-└── nv_dark/
+└── nv_plugin/
     ├── src/
     └── tools/ 
         └── build.py
