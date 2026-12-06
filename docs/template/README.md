@@ -1,6 +1,8 @@
-# nv_plugin
+[Home](https://peter88213.github.io/novelibre-en/) > nv_plugin plugin
 
-The [novelibre](https://github.com/peter88213/novelibre/) Python program helps authors organize novels.  
+---
+
+The [novelibre](https://peter88213.github.io/novelibre-en/) Python program helps authors organize novels.  
 
 *nv_plugin* is a plugin providing . 
 
@@ -8,7 +10,7 @@ The [novelibre](https://github.com/peter88213/novelibre/) Python program helps a
 
 ## Requirements
 
-- [novelibre](https://github.com/peter88213/novelibre/) version $ApiVersion+
+- [novelibre](https://peter88213.github.io/novelibre-en/) version $ApiVersion+
 
 ## Download and install
 
@@ -19,7 +21,8 @@ Download the latest release [nv_plugin_v$Version.pyz](https://github.com/peter88
 - Launch *nv_plugin_v$Version.pyz* by double-clicking (Windows desktop),
 - or execute `python nv_plugin_v$Version.pyz` (Windows), resp. `python3 nv_plugin_v$Version.pyz` (Linux) on the command line.
 
-> [!IMPORTANT]
+> **Important**
+>
 > Many web browsers recognize the download as an executable file and offer to open it immediately. 
 > This starts the installation under Windows.
 > 

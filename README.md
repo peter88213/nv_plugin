@@ -1,6 +1,8 @@
-# nv_plugin
+[Home](https://peter88213.github.io/novelibre-en/) > nv_plugin plugin
 
-A plugin for [novelibre](https://github.com/peter88213/novelibre)
+---
+
+A plugin for [novelibre](https://peter88213.github.io/novelibre-en)
 
 
 ## License
